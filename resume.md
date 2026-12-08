@@ -8,13 +8,13 @@ Islamabad, Pakistan · irfan.pak@gmail.com · +92 300 9542170 · [linkedin.com/i
 
 ## Summary
 
-Agentic AI engineer who ships AI agents into real business workflows, with the guardrails, observability and fallback paths that make them safe to run. Backed by 25+ years of software delivery and project leadership, 15+ of them building automotive SaaS for US dealerships, owning everything from requirements and enterprise API integrations to the Linux infrastructure underneath. Currently building MCP apps and Claude Skills.
+Agentic AI engineer who ships AI agents into real business workflows, with the guardrails, grounding evals and fallback paths that make them safe to run. Backed by 25+ years of software delivery and project leadership, 15+ of them building automotive SaaS for US dealerships, owning everything from requirements and enterprise API integrations to the Linux infrastructure underneath. Currently building MCP apps and Claude Skills.
 
 ---
 
 ## Skills
 
-- **Agentic AI:** OpenAI Agents SDK, LangGraph, CrewAI, Model Context Protocol (MCP), Claude Code Skills and Hooks, RAG, guardrails, n8n, local models via Ollama
+- **Agentic AI:** OpenAI Agents SDK, LangGraph, CrewAI, Model Context Protocol (MCP), Claude Code Skills and Hooks, RAG (Qdrant), guardrails, grounding evals, n8n, local models via Ollama
 - **Backend:** Python, FastAPI, SQLModel, Pydantic, httpx, PostgreSQL, MySQL
 - **Frontend:** Next.js 15/16 (App Router, Middleware), React, TypeScript, Tailwind CSS, shadcn/ui, Drizzle ORM, Better Auth, three.js
 - **Infrastructure:** AWS EC2, Docker, nginx, Kubernetes, RabbitMQ, Linux server administration, GitHub Actions
@@ -43,7 +43,8 @@ Agentic AI engineer who ships AI agents into real business workflows, with the g
 
 - Managed the technical department to deliver client projects within time, cost and scope, and handled RFPs and negotiations.
 
-*Oct 2007 – Feb 2008 · Career break for PMP study*
+### Career break · Professional development
+*Oct 2007 – Feb 2008*
 
 ### Islamabad Software Factory · Project Manager
 *Sep 2000 – Oct 2007*
@@ -58,7 +59,7 @@ Agentic AI engineer who ships AI agents into real business workflows, with the g
 ### Galaxy View: 3D astronomy explorer with an AI guide · [github.com/gurupak/galaxy-view](https://github.com/gurupak/galaxy-view)
 *Next.js 16 · React Three Fiber · FastAPI · SQLModel · OpenAI Agents SDK · Better Auth · Neon Postgres*
 - **Nova**, an AI guide built on the OpenAI Agents SDK, answers questions and flies the camera, changes time speed and resets the view through 4 validated tools.
-- Layered guardrails: rate limits, prompt-injection checks, PII redaction, a topic classifier, capped tool calls and a grounding check against NASA facts. A failed answer is regenerated once, then replaced with an honest "I'd rather not guess".
+- Layered guardrails: rate limits, prompt-injection checks, PII redaction, a topic classifier, capped tool calls and grounding evals against NASA facts. A failed answer is regenerated once, then replaced with an honest "I'd rather not guess".
 - True-scale explorer with 29,811 stars and ~3,200 small bodies placed from NASA/JPL data, plus lessons with server-side grading and live progress over SSE.
 
 ### Knowledge System of Record with MCP agent interface
