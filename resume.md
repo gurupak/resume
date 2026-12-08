@@ -8,7 +8,7 @@ Islamabad, Pakistan · irfan.pak@gmail.com · +92 300 9542170 · [linkedin.com/i
 
 ## Summary
 
-Agentic AI engineer and technical project manager with 25+ years in software delivery, including 15+ years in automotive SaaS for US dealerships. I build agentic AI systems that run in production, not just in demos: autonomous agents, RAG pipelines and LLM integrations that sit inside real business workflows. I own both architecture and delivery, from requirement docs and services to enterprise API integrations and the Linux infrastructure they run on. I focus on what makes agents reliable: guardrails, observability and fallback paths. I'm currently building with the Model Context Protocol (MCP) and Claude Skills.
+Agentic AI engineer and technical project manager with 25+ years in software delivery, 15+ of them building automotive SaaS for US dealerships. Ships AI agents into real business workflows with guardrails, observability and fallback paths, and owns delivery end to end, from requirements and enterprise API integrations to the Linux infrastructure underneath. Currently building MCP apps and Claude Skills.
 
 ---
 
@@ -25,23 +25,20 @@ Agentic AI engineer and technical project manager with 25+ years in software del
 
 ## Experience
 
-### PROCARMA · Senior Project Manager & Agentic AI Engineer
-*Automotive SaaS for US dealerships · United States · Jan 2011 – Present*
+### EmergentSoft / PROCARMA · Senior Project Manager & Agentic AI Engineer
+*Automotive SaaS for US dealerships · Islamabad, Pakistan / United States · Jul 2010 – Present*
+
+*Joined EmergentSoft in 2010 with PROCARMA as its client. The two now operate as one company: EmergentSoft locally, PROCARMA in the US.*
 
 - Own the architecture and delivery of a multi-application platform serving US car dealerships, from requirement docs through build, integration and operations.
-- Shipped **3 AI agents to production** for internal PROCARMA teams: a campaign agent that schedules and sets up broadcast campaigns, a customer agent that answers questions on customer and contract details, and an analytics agent for sales data analysis.
-- Built them with the OpenAI Agents SDK, LangGraph, CrewAI and MCP, with guardrails that keep each agent in its domain and fallbacks for when a model is unavailable or wrong.
+- Built **Broadcast AI**, an agent that schedules and sets up broadcast campaigns. It's **used daily by a 3-person team** and saves **1–2 days of manual setup** per campaign.
+- Shipped a second agent that answers questions on customer and contract details. A third, for sales data analysis, is **in development as an MCP app**.
+- Build agents with the OpenAI Agents SDK, LangGraph, CrewAI and MCP, with guardrails that keep each one in its domain and fallbacks for when a model is unavailable or wrong.
 - Delivered and maintain **12+ Next.js applications in production**.
 - Built a data pipeline that **replaced a recurring manual Excel reporting cycle**.
 - Integrated dealer management systems (DMS) and payment gateways with the platform's services.
 - Run the Linux infrastructure (AWS EC2, Docker, nginx), including full incident response when servers were compromised.
-- Led backend development of the PROCARMA website and mobile app development on iOS and Android, plus a metaverse implementation on Vuzix smart glasses.
-
-### EmergentSoft · Senior Project Manager
-*Jul 2010 – Present*
-
-- Manage all technical activities and the complete project lifecycle.
-- Lead project negotiations with clients from first contact through delivery.
+- Led backend development of the website, iOS and Android apps, and a metaverse implementation on Vuzix smart glasses.
 
 ### Digital Prodigy · Project Manager
 *Mar 2008 – May 2010*
@@ -52,13 +49,19 @@ Agentic AI engineer and technical project manager with 25+ years in software del
 ### Islamabad Software Factory · Project Manager
 *Sep 2000 – Oct 2007*
 
-- Headed the software development department: hiring, evaluation and team management.
-- Worked directly with international clients, and supported business development with quotes and proposals.
-- Implemented ISO 9001:2000 documentation, and led system analysis and design, project implementation and client training.
+- Headed the software development department: hiring, team management and delivery for international clients.
+- Implemented ISO 9001:2000 documentation, and led system analysis, design and client training.
 
 ---
 
 ## Selected Projects
+
+### Galaxy View: 3D astronomy explorer with an AI guide · [github.com/gurupak/galaxy-view](https://github.com/gurupak/galaxy-view)
+*Next.js 16 · React Three Fiber · FastAPI · SQLModel · OpenAI Agents SDK · Better Auth · Neon Postgres*
+- Interactive 3D journey from the Solar System to the Milky Way and Local Group: planets placed in real time from NASA/JPL orbital elements, 29,811 nearby stars and ~3,200 small bodies at true scale, with a floating-origin renderer so AU and millions of light years share one view.
+- **Nova**, an AI guide built on the OpenAI Agents SDK, answers questions and can fly the camera, change time speed and reset the view through 4 validated tools.
+- Layered guardrails: input rate limits, prompt-injection checks and PII redaction, a topic classifier, capped tool calls and turns, and a grounding check against NASA facts. Failed answers are regenerated once, then replaced with an honest "I'd rather not guess". The model provider is swappable.
+- Learning platform with 66 planned lessons in 3D, server-side quiz grading, XP and badges, and live progress pushed over SSE with Postgres LISTEN/NOTIFY.
 
 ### Knowledge System of Record with MCP agent interface
 *MCP · Node.js · Docker · Vercel*
