@@ -1,89 +1,107 @@
 # Irfan Ahmed
 
-**AI Developer · Agentic AI Full-Stack Engineer**
+**Agentic AI Engineer · Senior Technical Project Manager**
 
-[City, Country] · [Phone] · [Email] · [LinkedIn URL] · [GitHub: github.com/gurupak](https://github.com/gurupak) · [Portfolio URL]
-
----
-
-## Professional Summary
-
-AI developer and full-stack engineer who builds agentic AI applications end to end, from multi-agent orchestration to production web front ends. Hands-on with the OpenAI Agents SDK, LangGraph, CrewAI and n8n for designing tool-using agents and automated workflows, backed by Python FastAPI services and modern Next.js (App Router) interfaces. Currently focused on building **MCP (Model Context Protocol) Apps** that connect AI assistants to real tools, data and user interfaces.
+Islamabad, Pakistan · irfan.pak@gmail.com · +92 300 9542170 · [linkedin.com/in/gurupak](https://www.linkedin.com/in/gurupak) · [github.com/gurupak](https://github.com/gurupak)
 
 ---
 
-## Core Skills
+## Summary
 
-| Area | Technologies |
-| --- | --- |
-| **Agentic AI** | OpenAI Agents SDK, LangGraph, CrewAI, n8n, tool calling, multi-agent orchestration, guardrails, handoffs |
-| **MCP** | Model Context Protocol servers and clients, MCP Apps, tool and resource design |
-| **LLMs** | Prompt engineering, structured outputs, RAG, embeddings, evaluation |
-| **Frontend** | Next.js (App Router, Server Components, Server Actions, Middleware), React, TypeScript, Tailwind CSS, shadcn/ui |
-| **Backend** | Python, FastAPI, SQLModel, Pydantic, REST APIs, async programming |
-| **Data** | PostgreSQL, SQLite, vector databases [e.g. pgvector / Qdrant] |
-| **DevOps & Tools** | Git, GitHub, Docker, [CI/CD tool], [Cloud provider], Linux |
+Agentic AI engineer and technical project manager with 25+ years in software delivery, including 15+ years in automotive SaaS for US dealerships. I build agentic AI systems that run in production, not just in demos: autonomous agents, RAG pipelines and LLM integrations that sit inside real business workflows. I own both architecture and delivery, from requirement docs and services to enterprise API integrations and the Linux infrastructure they run on. I focus on what makes agents reliable: guardrails, observability and fallback paths. I'm currently building with the Model Context Protocol (MCP) and Claude Skills.
 
 ---
 
-## Professional Experience
+## Skills
 
-### [Job Title, e.g. AI / Full-Stack Developer] | [Company Name]
-*[City, Country or Remote] · [Month YYYY] – [Present]*
-
-- Designed and built agentic AI features using [OpenAI Agents SDK / LangGraph], enabling [outcome, e.g. automated support triage] and [measurable impact, e.g. cutting manual effort by X%].
-- Developed FastAPI + SQLModel microservices exposing tools and data to AI agents, with typed schemas and async endpoints.
-- Built Next.js App Router front ends with shadcn/ui, using Middleware for route protection and authentication.
-- Automated business workflows with n8n, integrating [systems, e.g. CRM, email, Slack] and reducing [metric] by [X].
-
-### [Job Title] | [Company Name]
-*[City, Country or Remote] · [Month YYYY] – [Month YYYY]*
-
-- [Achievement with a measurable result.]
-- [Achievement showing ownership of a feature or system.]
-- [Achievement showing collaboration or mentoring.]
+- **Agentic AI:** OpenAI Agents SDK, LangGraph, CrewAI, Model Context Protocol (MCP), Claude Code Skills and Hooks, RAG, n8n, local models via Ollama
+- **Backend:** Python, FastAPI, SQLModel, Pydantic, httpx, PostgreSQL, MySQL
+- **Frontend:** Next.js 15/16 (App Router, Middleware), React, TypeScript, Tailwind CSS, shadcn/ui, Drizzle ORM, Better Auth, three.js
+- **Infrastructure:** AWS EC2, Docker, nginx, Kubernetes, RabbitMQ, Linux server administration, GitHub Actions
+- **Quality:** pytest, mypy (strict), Vitest, Playwright, spec-driven development
+- **Delivery:** Project lifecycle management, requirements and RFPs, client negotiation, team leadership, ISO 9001 documentation
 
 ---
 
-## Projects
+## Experience
 
-### [MCP App Project Name] · *In progress*
-*Python / TypeScript · Model Context Protocol* · [Repo link]
-- Building an MCP App that exposes [tools / data source] to AI assistants through a standard MCP server, with an interactive UI rendered inside the chat client.
-- Designing clear tool schemas, resource endpoints and auth so agents can act safely on real user data.
+### PROCARMA · Senior Project Manager & Agentic AI Engineer
+*Automotive SaaS for US dealerships · United States · Jan 2011 – Present*
 
-### [Multi-Agent System Project Name]
-*OpenAI Agents SDK · LangGraph · FastAPI* · [Repo link]
-- Built a multi-agent system where specialised agents [research / plan / execute] with handoffs, guardrails and tracing.
-- Served agents through a FastAPI backend with SQLModel persistence for conversation state and results.
+- Own the architecture and delivery of a multi-application platform serving US car dealerships, from requirement docs through build, integration and operations.
+- Shipped **3 AI agents to production** for internal PROCARMA teams: a campaign agent that schedules and sets up broadcast campaigns, a customer agent that answers questions on customer and contract details, and an analytics agent for sales data analysis.
+- Built them with the OpenAI Agents SDK, LangGraph, CrewAI and MCP, with guardrails that keep each agent in its domain and fallbacks for when a model is unavailable or wrong.
+- Delivered and maintain **12+ Next.js applications in production**.
+- Built a data pipeline that **replaced a recurring manual Excel reporting cycle**.
+- Integrated dealer management systems (DMS) and payment gateways with the platform's services.
+- Run the Linux infrastructure (AWS EC2, Docker, nginx), including full incident response when servers were compromised.
+- Led backend development of the PROCARMA website and mobile app development on iOS and Android, plus a metaverse implementation on Vuzix smart glasses.
 
-### [Full-Stack AI Web App Project Name]
-*Next.js · shadcn/ui · FastAPI · SQLModel* · [Live link] · [Repo link]
-- Delivered a full-stack AI application with streaming chat UI, authenticated routes via Next.js Middleware, and a Python API layer.
-- [Key result, e.g. number of users, response time, or feature highlight.]
+### EmergentSoft · Senior Project Manager
+*Jul 2010 – Present*
 
-### [Workflow Automation Project Name]
-*n8n · CrewAI* · [Repo link]
-- Orchestrated a CrewAI crew inside n8n workflows to automate [task], triggered by [webhook / schedule / event].
+- Manage all technical activities and the complete project lifecycle.
+- Lead project negotiations with clients from first contact through delivery.
+
+### Digital Prodigy · Project Manager
+*Mar 2008 – May 2010*
+
+- Negotiated projects and RFP details with clients.
+- Managed the technical department to deliver projects within time, cost and scope across the software development lifecycle.
+
+### Islamabad Software Factory · Project Manager
+*Sep 2000 – Oct 2007*
+
+- Headed the software development department: hiring, evaluation and team management.
+- Worked directly with international clients, and supported business development with quotes and proposals.
+- Implemented ISO 9001:2000 documentation, and led system analysis and design, project implementation and client training.
+
+---
+
+## Selected Projects
+
+### Knowledge System of Record with MCP agent interface
+*MCP · Node.js · Docker · Vercel*
+- Set up a governed knowledge base that serves both people (a static site) and AI agents (an MCP server that answers with citations and declines when the record doesn't cover the question).
+- Governance rules control who can approve and take down each document.
+
+### Project Schedule (Gantt) App · PROCARMA
+*Next.js App Router · TypeScript · Drizzle ORM · Better Auth · Postgres · Vitest · Playwright*
+- Customer-facing Gantt chart with day/week/month zoom, virtualised timelines and route protection via Next.js Middleware.
+- Built spec-first, with unit tests, end-to-end tests, accessibility linting and bundle-size checks.
+
+### Mail-Lab: newsletter CLI · [github.com/gurupak/mail-lab-subscribers](https://github.com/gurupak/mail-lab-subscribers)
+*Python · uv · Pydantic · httpx*
+- Validates subscriber lists, checks each issue against six written email rules, and sends with limited concurrency.
+- Idempotency keys stop duplicate sends on retry, retries cover only 500, 429 and timeouts, and a Claude Code hook blocks risky tool calls.
+
+### AI Email Campaign Studio · [github.com/gurupak/email-marketing-studio](https://github.com/gurupak/email-marketing-studio)
+*Claude Code Skills · Hooks · Resend*
+- Claude Code workspace that plans and writes dealer email campaigns in a brand voice, with a personalisation skill per lead group.
+- A send-guard hook blocks any email to real addresses.
+
+### Lecture Transcriber
+*Python · faster-whisper (GPU) · PySide6 · yt-dlp*
+- Desktop app that downloads or records lectures and produces timed transcripts with local speech-to-text on GPU.
+
+### Daily 3D Golf Game
+*Next.js 16 · shadcn/ui · three.js · Web Workers*
+- Browser game with a daily course, leaderboards, shareable rounds with generated social images, and a course editor.
+- Terrain is generated in a Web Worker so the frame loop stays smooth.
 
 ---
 
 ## Education
 
-**[Degree, e.g. Bachelor of Science in Computer Science]**
-[University Name], [City, Country] · [YYYY] – [YYYY]
+- **EMS, Information Technology** · Preston University · 2006 – 2007
+- **Bachelor of Computer Sciences** · NCCS · 1997 – 2000
 
 ---
 
-## Certifications & Learning
+## Certifications & Training
 
-- [Certification Name] · [Issuer] · [YYYY]
-- [Course / Program, e.g. Agentic AI program] · [Provider] · [YYYY]
-- Currently learning: building MCP Apps and MCP servers
+- PCAP: Programming Essentials in Python
+- AI for Everyone
+- FDE-102 Claude Architecture Certificate · Panaversity · *in progress* · [github.com/gurupak/FDE-102](https://github.com/gurupak/FDE-102)
 
----
-
-## Additional
-
-- **Languages:** [e.g. English (Professional), Urdu (Native)]
-- **Interests:** Agentic AI, developer tooling, open source, [other]
+**Languages:** English (Professional Working)
